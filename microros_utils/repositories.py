@@ -128,7 +128,7 @@ class Sources:
     mcu_environments = {
         'humble': [
             Repository("micro-CDR", "https://github.com/eProsima/micro-CDR", "humble", "ros2"),
-            Repository("Micro-XRCE-DDS-Client", "https://github.com/eProsima/Micro-XRCE-DDS-Client", "humble", "ros2"),
+            Repository("Micro-XRCE-DDS-Client", "https://github.com/eProsima/Micro-XRCE-DDS-Client", "humble", "master"),
             Repository("rcl", "https://github.com/micro-ROS/rcl", "humble"),
             Repository("rclc", "https://github.com/ros2/rclc", "humble"),
             Repository("micro_ros_utilities", "https://github.com/micro-ROS/micro_ros_utilities", "humble"),
@@ -150,7 +150,7 @@ class Sources:
         ],
         'iron': [
             Repository("micro-CDR", "https://github.com/eProsima/micro-CDR", "iron", "ros2"),
-            Repository("Micro-XRCE-DDS-Client", "https://github.com/eProsima/Micro-XRCE-DDS-Client", "iron", "ros2"),
+            Repository("Micro-XRCE-DDS-Client", "https://github.com/eProsima/Micro-XRCE-DDS-Client", "iron", "master"),
             Repository("rcl", "https://github.com/micro-ROS/rcl", "iron"),
             Repository("rclc", "https://github.com/ros2/rclc", "iron"),
             Repository("micro_ros_utilities", "https://github.com/micro-ROS/micro_ros_utilities", "iron"),
@@ -174,7 +174,7 @@ class Sources:
         ],
         'jazzy': [
             Repository("micro-CDR", "https://github.com/eProsima/micro-CDR", "jazzy", "ros2"),
-            Repository("Micro-XRCE-DDS-Client", "https://github.com/eProsima/Micro-XRCE-DDS-Client", "jazzy", "ros2"),
+            Repository("Micro-XRCE-DDS-Client", "https://github.com/eProsima/Micro-XRCE-DDS-Client", "jazzy", "master"),
             Repository("rcl", "https://github.com/micro-ROS/rcl", "jazzy"),
             Repository("rclc", "https://github.com/ros2/rclc", "jazzy"),
             Repository("micro_ros_utilities", "https://github.com/micro-ROS/micro_ros_utilities", "jazzy"),
@@ -198,7 +198,7 @@ class Sources:
         ],
         'kilted': [
             Repository("micro-CDR", "https://github.com/eProsima/micro-CDR", "kilted", "ros2"),
-            Repository("Micro-XRCE-DDS-Client", "https://github.com/eProsima/Micro-XRCE-DDS-Client", "kilted", "ros2"),
+            Repository("Micro-XRCE-DDS-Client", "https://github.com/eProsima/Micro-XRCE-DDS-Client", "kilted", "master"),
             Repository("rcl", "https://github.com/micro-ROS/rcl", "kilted"),
             Repository("rclc", "https://github.com/ros2/rclc", "kilted"),
             Repository("micro_ros_utilities", "https://github.com/micro-ROS/micro_ros_utilities", "kilted"),
@@ -222,7 +222,7 @@ class Sources:
         ],
         'lyrical': [
             Repository("micro-CDR", "https://github.com/eProsima/micro-CDR", "lyrical", "ros2"),
-            Repository("Micro-XRCE-DDS-Client", "https://github.com/eProsima/Micro-XRCE-DDS-Client", "lyrical", "ros2"),
+            Repository("Micro-XRCE-DDS-Client", "https://github.com/eProsima/Micro-XRCE-DDS-Client", "lyrical", "master"),
             Repository("rcl", "https://github.com/micro-ROS/rcl", "lyrical"),
             Repository("rclc", "https://github.com/ros2/rclc", "lyrical", "rolling"),
             Repository("micro_ros_utilities", "https://github.com/micro-ROS/micro_ros_utilities", "lyrical"),
@@ -246,7 +246,7 @@ class Sources:
         ],
         'rolling': [
             Repository("micro-CDR", "https://github.com/eProsima/micro-CDR", "rolling", "ros2"),
-            Repository("Micro-XRCE-DDS-Client", "https://github.com/eProsima/Micro-XRCE-DDS-Client", "rolling", "ros2"),
+            Repository("Micro-XRCE-DDS-Client", "https://github.com/eProsima/Micro-XRCE-DDS-Client", "rolling", "master"),
             Repository("rcl", "https://github.com/micro-ROS/rcl", "rolling"),
             Repository("rclc", "https://github.com/ros2/rclc", "rolling"),
             Repository("micro_ros_utilities", "https://github.com/micro-ROS/micro_ros_utilities", "rolling"),
